@@ -1,6 +1,6 @@
 {
 	"$schema": "vscode://schemas/color-theme",
-	"name": "PearAI Light",
+	"name": "Cortex Lab Light",
 	"include": "./light_plus.json",
 	"colors": {
 		"activityBar.activeBorder": "#000000",

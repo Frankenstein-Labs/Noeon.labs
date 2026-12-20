@@ -1,6 +1,6 @@
 {
 	"$schema": "vscode://schemas/color-theme",
-	"name": "PearAI Dark",
+	"name": "Cortex Lab Dark",
 	"include": "./dark_plus.json",
 	"colors": {
 		"activityBar.activeBorder": "#FFFFFF",

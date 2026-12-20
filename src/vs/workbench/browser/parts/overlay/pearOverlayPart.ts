@@ -100,7 +100,7 @@ export class PearOverlayPart extends Part {
 			this.state = "open";
 			this.lock();
 
-			// setting the theme to PearAI Dark on first launch here to avoid flicker
+			// setting the theme to Cortex Lab Dark on first launch here to avoid flicker
 			this._instantiationService.invokeFunction((accessor) => {
 				const configurationService = accessor.get(IConfigurationService);
 				configurationService.updateValue(
@@ -398,7 +398,7 @@ export class PearOverlayPart extends Part {
 	show(tab?: string): void
 	show(): void {
 		if (this.state === "loading") {
-			console.warn("Can't open PearAI while loading");
+			console.warn("Can't open Cortex Lab while loading");
 			return;
 		}
 
@@ -407,7 +407,7 @@ export class PearOverlayPart extends Part {
 
 	hide(): void {
 		if (this.state === "loading") {
-			console.warn("Can't close PearAI while loading");
+			console.warn("Can't close Cortex Lab while loading");
 			return;
 		}
 		this.close();
@@ -415,7 +415,7 @@ export class PearOverlayPart extends Part {
 
 	toggle(): void {
 		if (this.state === "loading") {
-			console.warn("Can't toggle PearAI while loading");
+			console.warn("Can't toggle Cortex Lab while loading");
 			return;
 		}
 		this.toggleOpenClose();

@@ -254,7 +254,7 @@ export class EditorGroupWatermark extends Disposable {
 		creatorButton.style.border = 'none';
 
 
-		const creatorTextSpan = append(creatorButton, $('span.text', {}, localize('watermark.openCreator', "PearAI Creator")));
+		const creatorTextSpan = append(creatorButton, $('span.text', {}, localize('watermark.openCreator', "Cortex Lab Creator")));
 		creatorTextSpan.style.flex = '1';
 		creatorTextSpan.style.textAlign = 'center';
 

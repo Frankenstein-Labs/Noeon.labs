@@ -22,7 +22,7 @@ export class ClosePearOverlayAction extends Action2 {
 	constructor() {
 		super({
 			id: ClosePearOverlayAction.ID,
-			title: { value: "Close PearAI Popup", original: "Close PearAI Popup" },
+			title: { value: "Close Cortex Lab Popup", original: "Close Cortex Lab Popup" },
 			f1: true,
 			keybinding: {
 				weight: 200,
@@ -45,8 +45,8 @@ export class TogglePearOverlayAction extends Action2 {
 		super({
 			id: TogglePearOverlayAction.ID,
 			title: {
-				value: "Toggle PearAI Popup",
-				original: "Toggle PearAI Popup",
+				value: "Toggle Cortex Lab Popup",
+				original: "Toggle Cortex Lab Popup",
 			},
 			f1: true,
 			keybinding: {
@@ -69,8 +69,8 @@ export class MarkPearAIFirstLaunchCompleteAction extends Action2 {
 		super({
 			id: MarkPearAIFirstLaunchCompleteAction.ID,
 			title: {
-				value: "Mark PearAI First Launch Key Complete",
-				original: "Mark PearAI First Launch Key Complete",
+				value: "Mark Cortex Lab First Launch Key Complete",
+				original: "Mark Cortex Lab First Launch Key Complete",
 			},
 			f1: true,
 		});
@@ -83,7 +83,7 @@ export class MarkPearAIFirstLaunchCompleteAction extends Action2 {
 		// const commandService = accessor.get(ICommandService);  // Get command service early
 		// notificationService.notify({
 		// 	severity: Severity.Info,
-		// 	message: 'Successfully marked PearAI first launch Key complete',
+		// 	message: 'Successfully marked Cortex Lab first-launch key complete',
 		// 	actions: {
 		// 		primary: [{
 		// 			id: 'reloadWindow',
@@ -107,8 +107,8 @@ export class ResetPearAIFirstLaunchKeyAction extends Action2 {
 		super({
 			id: ResetPearAIFirstLaunchKeyAction.ID,
 			title: {
-				value: "Reset PearAI First Launch Key",
-				original: "Reset PearAI First Launch Key",
+				value: "Reset Cortex Lab First Launch Key",
+				original: "Reset Cortex Lab First Launch Key",
 			},
 			f1: true,
 		});
@@ -122,7 +122,7 @@ export class ResetPearAIFirstLaunchKeyAction extends Action2 {
 		storageService.store(PEARAI_FIRST_LAUNCH_KEY, false, 0, 0);
 		notificationService.notify({
 			severity: Severity.Info,
-			message: "Successfully reset PearAI first launch Key",
+			message: "Successfully reset Cortex Lab first-launch key",
 			actions: {
 				primary: [
 					{
@@ -148,8 +148,8 @@ export class IsPearAIFirstLaunchAction extends Action2 {
 		super({
 			id: IsPearAIFirstLaunchAction.ID,
 			title: {
-				value: "Is PearAI First Launch",
-				original: "Is PearAI First Launch",
+				value: "Is Cortex Lab First Launch",
+				original: "Is Cortex Lab First Launch",
 			},
 			f1: true,
 		});

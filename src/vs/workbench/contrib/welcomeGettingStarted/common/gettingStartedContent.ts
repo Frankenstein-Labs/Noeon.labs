@@ -235,8 +235,8 @@ function createCopilotSetupStep(id: string, button: string, when: string, includ
 export const walkthroughs: GettingStartedWalkthroughContent = [
 	{
 		id: 'Setup',
-		title: localize('gettingStarted.setup.title', "Get Started With PearAI"),
-		description: localize('gettingStarted.setup.description', "Welcome to PearAI, your AI code editor! Let's personalize your editor and get you familiar with the AI tools."),
+		title: localize('gettingStarted.setup.title', "Get Started With Cortex Lab"),
+		description: localize('gettingStarted.setup.description', "Welcome to Cortex Lab, your AI code editor! Let's personalize your editor and get you familiar with the AI tools."),
 		isFeatured: true,
 		icon: setupIcon,
 		when: '!isWeb',
@@ -261,7 +261,7 @@ export const walkthroughs: GettingStartedWalkthroughContent = [
 				{
 					id: 'talk',
 					title: 'Talk To Your Codebase Directly',
-					description: 'Type in the chat box (CMD+L, CTRL+L on Windows) to ask questions about your code. PearAI uses Retrival Augmented Generation to add context to your prompts, but you can also directly reference code by including other files in the chat by adding  @filename. This also works for folders, docs, terminal content, codebase, and more!',
+					description: 'Type in the chat box (CMD+L, CTRL+L on Windows) to ask questions about your code. Cortex Lab uses Retrieval Augmented Generation to add context to your prompts, but you can also directly reference code by including other files in the chat by adding  @filename. This also works for folders, docs, terminal content, codebase, and more!',
 					media: {
 						type: 'image',
 						path: 'talkToCode.png',
