@@ -59,9 +59,9 @@ else {
 	if (Object.keys(product).length === 0) {
 		Object.assign(product, {
 			version: '1.95.0-dev',
-			nameShort: 'PearAI Dev',
-			nameLong: 'PearAI Dev',
-			applicationName: 'pearai',
+			nameShort: 'Cortex Lab Dev',
+			nameLong: 'Cortex Lab Dev',
+			applicationName: 'cortexlab',
 			dataFolderName: '.pearai',
 			urlProtocol: 'pearai',
 			reportIssueUrl: 'https://github.com/microsoft/vscode/issues/new',

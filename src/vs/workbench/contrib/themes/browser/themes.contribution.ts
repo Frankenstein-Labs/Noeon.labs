@@ -631,10 +631,10 @@ function toEntry(theme: IWorkbenchTheme): ThemeItem {
 	return item;
 }
 
-function toEntries(themes: Array<IWorkbenchTheme>, category?: string, showOnlyPearAI: boolean = true): QuickPickInput<ThemeItem>[] {
+function toEntries(themes: Array<IWorkbenchTheme>, category?: string, showOnlyCortexLab: boolean = true): QuickPickInput<ThemeItem>[] {
 	const sorter = (t1: ThemeItem, t2: ThemeItem) => t1.label.localeCompare(t2.label);
 
-	if (!showOnlyPearAI) {
+	if (!showOnlyCortexLab) {
 		const entries: QuickPickInput<ThemeItem>[] = themes.map(toEntry).sort(sorter);
 		if (entries.length > 0 && category) {
 			entries.unshift({ type: 'separator', label: category });
@@ -642,15 +642,15 @@ function toEntries(themes: Array<IWorkbenchTheme>, category?: string, showOnlyPe
 		return entries;
 	}
 
-	// PearAI filtering logic
-	const pearAIThemes = themes.filter(t => t.label.includes('PearAI'));
-	const otherThemes = themes.filter(t => !t.label.includes('PearAI'));
+	// Cortex Lab filtering logic
+	const cortexLabThemes = themes.filter(t => t.label.includes('Cortex Lab'));
+	const otherThemes = themes.filter(t => !t.label.includes('Cortex Lab'));
 
 	const entries: QuickPickInput<ThemeItem>[] = [];
 
-	if (pearAIThemes.length > 0) {
-		entries.push({ type: 'separator', label: category ? category : 'PearAI Themes' });
-		entries.push(...pearAIThemes.map(toEntry).sort(sorter));
+	if (cortexLabThemes.length > 0) {
+		entries.push({ type: 'separator', label: category ? category : 'Cortex Lab Themes' });
+		entries.push(...cortexLabThemes.map(toEntry).sort(sorter));
 	}
 
 	if (otherThemes.length > 0) {
@@ -936,7 +936,7 @@ class DefaultThemeUpdatedNotificationContribution implements IWorkbenchContribut
 			];
 			await this._notificationService.prompt(
 				Severity.Info,
-				localize({ key: 'themeUpdatedNotification', comment: ['{0} is the name of the new default theme'] }, "PearAI now ships with a new default theme '{0}'. If you prefer, you can switch back to the old theme or try one of the many other color themes available.", newTheme.label),
+				localize({ key: 'themeUpdatedNotification', comment: ['{0} is the name of the new default theme'] }, "Cortex Lab now ships with a new default theme '{0}'. If you prefer, you can switch back to the old theme or try one of the many other color themes available.", newTheme.label),
 				choices,
 				{
 					onCancel: () => this._writeTelemetry('cancel')
@@ -964,7 +964,7 @@ class DefaultThemeUpdatedNotificationContribution implements IWorkbenchContribut
 			}];
 			await this._notificationService.prompt(
 				Severity.Info,
-				localize({ key: 'newThemeNotification', comment: ['{0} is the name of the new default theme'] }, "PearAI now ships with a new default theme '{0}'. Do you want to give it a try?", theme.label),
+				localize({ key: 'newThemeNotification', comment: ['{0} is the name of the new default theme'] }, "Cortex Lab now ships with a new default theme '{0}'. Do you want to give it a try?", theme.label),
 				choices,
 				{ onCancel: () => this._writeTelemetry('cancel') }
 			);

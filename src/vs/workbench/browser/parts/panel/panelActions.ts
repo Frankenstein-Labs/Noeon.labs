@@ -35,7 +35,7 @@ export class SwitchToPearAIIntegrationAction extends Action2 {
   constructor() {
     super({
       id: SwitchToPearAIIntegrationAction.ID,
-    title: localize2('switchToPearAIView', "Switch to PearAI Integration"),
+    title: localize2('switchToPearAIView', "Switch to Cortex Lab"),
     category: Categories.View,
     f1: true
     });
@@ -340,7 +340,7 @@ registerAction2(class extends Action2 {
 	constructor() {
 		super({
 			id: 'workbench.action.closeAuxiliaryBar',
-			title: localize2('closeSecondarySideBar', 'Hide PearAI Side Bar'),
+			title: localize2('closeSecondarySideBar', 'Hide Cortex Lab Side Bar'),
 			category: Categories.View,
 			icon: closeIcon,
 			menu: [{
@@ -414,7 +414,7 @@ class MoveViewsBetweenPanelsAction extends Action2 {
 }
 
 
-// Move Pear AI extension to PearAI Side Bar (Auxiliary Bar) (we want PearAI Side Bar to be default loaction for extension)
+// Move Pear AI extension to Cortex Lab Side Bar (Auxiliary Bar) (we want Cortex Lab Side Bar to be default loaction for extension)
 class MovePearExtensionToAuxBarAction extends MoveViewsBetweenPanelsAction {
     static readonly ID = 'workbench.action.movePearExtensionToAuxBar';
 
@@ -464,14 +464,14 @@ class MovePearExtensionToAuxBarAction extends MoveViewsBetweenPanelsAction {
 
 registerAction2(MovePearExtensionToAuxBarAction);
 
-// --- Move Panel Views To PearAI Side Bar
+// --- Move Panel Views To Cortex Lab Side Bar
 
 class MovePanelToSidePanelAction extends MoveViewsBetweenPanelsAction {
 	static readonly ID = 'workbench.action.movePanelToSidePanel';
 	constructor() {
 		super(ViewContainerLocation.Panel, ViewContainerLocation.AuxiliaryBar, {
 			id: MovePanelToSidePanelAction.ID,
-			title: localize2('movePanelToSecondarySideBar', "Move Panel Views To PearAI Side Bar"),
+			title: localize2('movePanelToSecondarySideBar', "Move Panel Views To Cortex Lab Side Bar"),
 			category: Categories.View,
 			f1: false
 		});
@@ -483,7 +483,7 @@ export class MovePanelToSecondarySideBarAction extends MoveViewsBetweenPanelsAct
 	constructor() {
 		super(ViewContainerLocation.Panel, ViewContainerLocation.AuxiliaryBar, {
 			id: MovePanelToSecondarySideBarAction.ID,
-			title: localize2('movePanelToSecondarySideBar', "Move Panel Views To PearAI Side Bar"),
+			title: localize2('movePanelToSecondarySideBar', "Move Panel Views To Cortex Lab Side Bar"),
 			category: Categories.View,
 			f1: true
 		});
@@ -493,7 +493,7 @@ export class MovePanelToSecondarySideBarAction extends MoveViewsBetweenPanelsAct
 registerAction2(MovePanelToSidePanelAction);
 registerAction2(MovePanelToSecondarySideBarAction);
 
-// --- Move PearAI Side Bar Views To Panel
+// --- Move Cortex Lab Side Bar Views To Panel
 
 class MoveSidePanelToPanelAction extends MoveViewsBetweenPanelsAction {
 	static readonly ID = 'workbench.action.moveSidePanelToPanel';
@@ -501,7 +501,7 @@ class MoveSidePanelToPanelAction extends MoveViewsBetweenPanelsAction {
 	constructor() {
 		super(ViewContainerLocation.AuxiliaryBar, ViewContainerLocation.Panel, {
 			id: MoveSidePanelToPanelAction.ID,
-			title: localize2('moveSidePanelToPanel', "Move PearAI Side Bar Views To Panel"),
+			title: localize2('moveSidePanelToPanel', "Move Cortex Lab Side Bar Views To Panel"),
 			category: Categories.View,
 			f1: false
 		});
@@ -514,7 +514,7 @@ export class MoveSecondarySideBarToPanelAction extends MoveViewsBetweenPanelsAct
 	constructor() {
 		super(ViewContainerLocation.AuxiliaryBar, ViewContainerLocation.Panel, {
 			id: MoveSecondarySideBarToPanelAction.ID,
-			title: localize2('moveSidePanelToPanel', "Move PearAI Side Bar Views To Panel"),
+			title: localize2('moveSidePanelToPanel', "Move Cortex Lab Side Bar Views To Panel"),
 			category: Categories.View,
 			f1: true
 		});

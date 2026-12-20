@@ -72,7 +72,7 @@ export const viewsContainersContribution: IJSONSchema = {
 			items: viewsContainerSchema
 		},
 		'auxiliarybar': {
-			description: localize('views.container.auxiliarybar', "Contribute views containers to PearAI Side Bar"),
+			description: localize('views.container.auxiliarybar', "Contribute views containers to Cortex Lab Side Bar"),
 			type: 'array',
 			items: viewsContainerSchema
 		}
